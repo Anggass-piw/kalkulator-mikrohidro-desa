@@ -1,0 +1,64 @@
+{
+  "turbines": [
+    {
+      "name": "Crossflow T-15",
+      "type": "crossflow",
+      "rated_kw": 15,
+      "min_head_m": 5,
+      "max_head_m": 30,
+      "min_flow_m3s": 0.08,
+      "max_flow_m3s": 0.35,
+      "efficiency": 0.72
+    },
+    {
+      "name": "Crossflow T-40",
+      "type": "crossflow",
+      "rated_kw": 40,
+      "min_head_m": 8,
+      "max_head_m": 40,
+      "min_flow_m3s": 0.15,
+      "max_flow_m3s": 0.6,
+      "efficiency": 0.76
+    },
+    {
+      "name": "Propeller TP-25",
+      "type": "propeller",
+      "rated_kw": 25,
+      "min_head_m": 3,
+      "max_head_m": 12,
+      "min_flow_m3s": 0.3,
+      "max_flow_m3s": 1.2,
+      "efficiency": 0.8
+    },
+    {
+      "name": "Francis F-75",
+      "type": "francis",
+      "rated_kw": 75,
+      "min_head_m": 15,
+      "max_head_m": 60,
+      "min_flow_m3s": 0.25,
+      "max_flow_m3s": 0.7,
+      "efficiency": 0.84
+    },
+    {
+      "name": "Francis F-120",
+      "type": "francis",
+      "rated_kw": 120,
+      "min_head_m": 20,
+      "max_head_m": 80,
+      "min_flow_m3s": 0.35,
+      "max_flow_m3s": 0.9,
+      "efficiency": 0.86
+    },
+    {
+      "name": "Pelton P-30",
+      "type": "pelton",
+      "rated_kw": 30,
+      "min_head_m": 30,
+      "max_head_m": 120,
+      "min_flow_m3s": 0.04,
+      "max_flow_m3s": 0.12,
+      "efficiency": 0.8
+    }
+  ]
+}
